@@ -7,6 +7,10 @@ This feature introduces a new way of handling and managin rights and permissions
 - Plugin **update** via ILIAS CLI update command.
 
 # Rights
+
+For info: [New Rights Specifications](https://docs.google.com/document/d/1DGOjwiox84TcBc2NXGowJDLyu6R8pNPFoMp5_pShx7Y/edit#heading=h.ifk2q322arry
+)
+
 ## Additions
 The following RBAC operations are introduced:
 - Download
@@ -21,9 +25,6 @@ The following RBAC operations are introduced:
 
 ## Removed
 - Copy
-
-For info: [New Rights Specifications](https://docs.google.com/document/d/1DGOjwiox84TcBc2NXGowJDLyu6R8pNPFoMp5_pShx7Y/edit#heading=h.ifk2q322arry
-)
 
 # Other Changes
 ## Create new Series
