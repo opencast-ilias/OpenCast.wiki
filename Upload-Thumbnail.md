@@ -4,7 +4,7 @@ With this feature, users are able to either upload thumbnail or to set a timepoi
 # Requirements
 - Opencast 15 or higher
 - Opencast **ingest** service
-- Opencast Workflows with thumbnail support [documentation](https://github.com/user-attachments/files/15915449/Documentation_.Upload.of.thumbnail.pdf)
+- Opencast Workflows with thumbnail support [(use this documentation)](https://github.com/user-attachments/files/15915449/Documentation_.Upload.of.thumbnail.pdf)
 - ILIAS 8
 - Plugin branch `release_8`, version 8.1.1 or higher
 
