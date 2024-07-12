@@ -1,7 +1,7 @@
 # Description
 With this feature, users are able to upload not only a video but a subtitle file in the same upload form.
 
-##Requirements
+## Requirements
 - Opencast 15 or higher
 - Opencast **ingest** service
 - ILIAS 8
