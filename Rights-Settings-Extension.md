@@ -34,7 +34,9 @@ By creating new series, the page now has a separate section called "Rights for m
 
 ## No Download -> Download Right
 "No Download" button in series settings is now switched to "Download" right.
-  - **NOTE**: In order to apply this transformation from "No Download" setting to Download right, administrators must perform the achieve CLI command `php setup/setup.php achieve ilOpenCastAgent.OpencastRBACRights -vv`. More info here: [CLI Commands (Update & Achieve)]()
+  - **NOTE**: In order to apply this transformation from "No Download" setting to Download right, administrators must perform the achieve CLI command `php setup/setup.php achieve ilOpenCastAgent.OpencastRBACRights -vv`.
+
+More info here: [CLI Commands (Update & Achieve)](https://github.com/opencast-ilias/OpenCast/wiki/Rights-Settings-Extension#cli-commands-update--achieve-important)
 
 ## No more series object "Copy"
 Copying the object has been removed or neutralized and would not duplicate the object anymore.
@@ -47,14 +49,18 @@ Copying the object has been removed or neutralized and would not duplicate the o
 
 For this feature to work, admin needs to make sure that:
 1. `ilOpenCastDBUpdateSteps` is dicovered by ILIAS itself:
+
   - This could be done via performing `composer dump-autoload` in the ILIAS root directory.
 
 2. Update has to be performed via CLI command in ILIAS root directory:
-  `php setup/setup.php update --plugin OpenCast -vv` or as general update `php setup/setup.php update`
+
+  - `php setup/setup.php update --plugin OpenCast -vv`
+  - or as general update `php setup/setup.php update`
 
 3. To update and reflect the new changes to the old series objects, admin needs to perform the **optional** achievement CLI command:
-  3.1. `php setup/setup.php achieve --list` to list the achievements
+
+  - 3.1. `php setup/setup.php achieve --list` to list the achievements
 
   [IMAGE]
 
-  3.2. `php setup/setup.php achieve ilOpenCastAgent.OpencastRBACRights -vv`: to perform the achievement
+  - 3.2. `php setup/setup.php achieve ilOpenCastAgent.OpencastRBACRights -vv`: to perform the achievement
