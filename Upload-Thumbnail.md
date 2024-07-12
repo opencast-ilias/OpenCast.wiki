@@ -4,7 +4,7 @@ With this feature, users are able to either upload thumbnail or to set a timepoi
 # Requirements
 - Opencast 15 or higher
 - Opencast **ingest** service
-- Opencast Workflows with thumbnail support [important info](https://github.com/user-attachments/files/15915449/Documentation_.Upload.of.thumbnail.pdf)
+- Opencast Workflows with thumbnail support [documentation](https://github.com/user-attachments/files/15915449/Documentation_.Upload.of.thumbnail.pdf)
 - ILIAS 8
 - Plugin branch `release_8`, version 8.1.1 or higher
 
@@ -26,7 +26,8 @@ OpenCast plugin configuration > Settings > Thumbnails
 
 ## Overview
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 16 17](https://github.com/user-attachments/assets/9ae34b83-d0ea-43bc-841c-74f7f33ddee8)
+
 
 ## Extra Configuration Change:
 After installing the new workflows to support the thumbnail upload, admins must change the "Processing Workflow ID" config setting to reflect the new workflow id under:
@@ -42,15 +43,18 @@ In upload form, under "Thumbnail" section, depending on the mode selection in th
 
 - Upload the thumbnail
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 17 28](https://github.com/user-attachments/assets/923df819-54c5-4f67-a122-a76dc690593c)
+
 
 - Set Timepoint
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 17 03](https://github.com/user-attachments/assets/44d6efad-845b-4444-ae2b-3b7a45dab6ef)
+
 
 - Select the mode
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 16 00](https://github.com/user-attachments/assets/9ad02fee-e33c-4b26-bceb-dc9c310c4fb8)
+
 
 
 
