@@ -15,7 +15,8 @@ OpenCast plugin configuration > Player > Enable OCT Text feature
 
 ## Overview
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 41 11](https://github.com/user-attachments/assets/fd78b341-4987-4ad9-98a2-2c8208724f76)
+
 
 ## Publication Usage:
 This feature introduces a new publication feature called "MPEG7 Catalog" that is responsible for reading the extracted segment texts from Opencast.
@@ -30,7 +31,8 @@ This feature introduces a new publication feature called "MPEG7 Catalog" that is
 - Mediatype: `text/xml`
 
 
-[IMAGE]
+![Screenshot 2024-07-12 at 14 41 49](https://github.com/user-attachments/assets/4ed85c54-b07d-4413-b6fa-d040411cb8c5)
+
 
 
 # Usage
