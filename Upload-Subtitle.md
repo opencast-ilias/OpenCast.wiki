@@ -1,21 +1,19 @@
-# Upload Subtitle
-
-## Description
+# Description
 With this feature, users are able to upload not only a video but a subtitle file in the same upload form.
 
-## Requirements
+##Requirements
 - Opencast 15 or higher
 - Opencast **ingest** service
 - ILIAS 8
 - Plugin branch `release_8`, version 8.1.1 or higher
 
-### Configurations
-##### Navigation
+# Configurations
+## Navigation
 Admins can find the related page for subtitles configuration under:
 
 OpenCast plugin configuration > Settings > Subtitles
 
-##### Setting options
+## Setting options
 - **Enable Subtitle Upload**: Enabling this will provide the feature to the end users.
   - **Accepted File Types**: File types accepted to be uploaded as subtitles.
     - **NOTE**: Please make sure that the selected file types are also added into File Suffix Positive List (Adaptations) of ILIAS Administrative Settings under:
@@ -25,14 +23,14 @@ OpenCast plugin configuration > Settings > Subtitles
 
 **Extra**: The list of available languages can be retrieved from Opencast List provider API using "Load language list from API" button. **Note**: for this to work, make sure API Version is set to "v1.10.0" or higher.
 
-##### Overview
+## Overview
 
 [IMAGE]
 
-### Uploading
-In upload page, users can upload **one** subtitle file per language, using the file upload inputs shown under "Subtitles" section.
+# Usage
+In upload form, users can upload **one** subtitle file per language, using the file upload inputs shown under "Subtitles" section.
 
-##### Overview
+## Overview
 
 [IMAGE]
 
