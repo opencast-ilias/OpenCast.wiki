@@ -30,7 +30,8 @@ The following RBAC operations are introduced:
 ## Create new Series
 By creating new series, the page now has a separate section called "Rights for members" which includes the new added rights to be set during series creatin.
 
-[IMAGE]
+![Screenshot 2024-07-12 at 13 35 10](https://github.com/user-attachments/assets/d45c248f-238c-45ba-a6d8-a1939d1c485c)
+
 
 ## No Download -> Download Right
 "No Download" button in series settings is now switched to "Download" right.
@@ -61,6 +62,8 @@ For this feature to work, admin needs to make sure that:
 
   - 3.1. `php setup/setup.php achieve --list` to list the achievements
 
-  [IMAGE]
+  
+![Screenshot 2024-07-12 at 13 35 39](https://github.com/user-attachments/assets/067b7966-938a-4d80-826d-af04740a52a7)
+
 
   - 3.2. `php setup/setup.php achieve ilOpenCastAgent.OpencastRBACRights -vv`: to perform the achievement
