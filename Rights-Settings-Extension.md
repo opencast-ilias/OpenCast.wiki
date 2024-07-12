@@ -4,7 +4,7 @@ This feature introduces a new way of handling and managin rights and permissions
 # Requirements
 - ILIAS 8
 - Plugin branch `release_8`, version 8.1.1 or higher
-- Plugin **update** via ILIAS CLI update command.
+- [Plugin **update** via ILIAS CLI update command](https://github.com/opencast-ilias/OpenCast/wiki/Rights-Settings-Extension#cli-commands-update--achieve-important)
 
 # Rights
 
