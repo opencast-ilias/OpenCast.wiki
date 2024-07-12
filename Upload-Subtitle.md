@@ -25,12 +25,14 @@ OpenCast plugin configuration > Settings > Subtitles
 
 ## Overview
 
-[IMAGE]
+![Screenshot 2024-07-12 at 11 38 31](https://github.com/user-attachments/assets/65d65d25-3c62-4ba4-94bc-ebf60732d2ea)
+
 
 # Usage
 In upload form, users can upload **one** subtitle file per language, using the file upload inputs shown under "Subtitles" section.
 
 ## Overview
 
-[IMAGE]
+![Screenshot 2024-07-12 at 11 40 15](https://github.com/user-attachments/assets/bae82a3f-ce89-4e8c-9a84-652aec8acc5f)
+
 
