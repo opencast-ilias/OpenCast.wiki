@@ -38,7 +38,7 @@ This feature introduces a new publication feature called "MPEG7 Catalog" that is
 # Usage
 By opening a video that has its texts processed and extracted by Opencast, you would see a new option in the Paella Player under:
 
-Settings > Transcription
+Settings > Transcriptions
 
 
 (The following example is taken from Opencast Paella Player and may vary from the ILIAS Paella Player in terms of looks and feel.)
